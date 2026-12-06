@@ -189,14 +189,7 @@ nav a {
 }
 
 
-@media (max-width: 600px) {
-    .navbar, .cards { flex-direction: column; }
-    nav { flex-wrap: wrap; justify-content: center; }
-    .logo { font-size: 28px; }
-    .life h1 { font-size: 38px; }
-    .life h2 { font-size: 35px; }
-    .card { width: 100%; }
-}
+
 .header {
     padding: 10px;
     background: rgba(118, 67, 14, 0.534);
