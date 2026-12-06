@@ -1,0 +1,26 @@
+    .header {
+    padding: 10px;
+    background: rgba(118, 67, 14, 0.534);
+    display: flex;
+    position: fixed;
+    width: 100%;
+    justify-content: space-evenly;
+    top: 0;
+    border: 2px solid black;
+    left: 0;
+    z-index: 10;
+    }
+
+    .head-child1
+    {
+    background-color: rgb(0, 76, 255);
+    }
+    footer {
+    bottom: 0;
+    background: red;
+    position: fixed;
+    width: 100%;
+    text-align: center;
+    left: 0;
+    padding: 12px 0;
+    }

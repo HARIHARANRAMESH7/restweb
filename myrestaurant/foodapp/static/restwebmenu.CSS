@@ -1,0 +1,99 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    background: yellow;
+    font-family: Georgia;
+}
+
+
+.header {
+    padding: 10px;
+    background: rgba(118, 67, 14, 0.534);
+    display: flex;
+    position: fixed;
+    width: 100%;
+    justify-content: space-evenly;
+    top: 0;
+    border: 2px solid black;
+    left: 0;
+    z-index: 10;
+}
+
+
+
+.tamil-foods {
+    padding-top: 100px;
+    padding-bottom: 60px;
+}
+
+.menu-title {
+    color: #1264d8;
+    font-size: 40px;
+}
+
+.menu-subtitle {
+    font-size: 18px;
+}
+
+.food-section h2 {
+    color: white;
+}
+
+
+.food-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 25px;
+    padding: 10px 20px;
+}
+
+
+.food-card {
+    display: flex;
+    flex-direction: column;
+    width: 165px;
+    height: 245px;
+    border: 1px solid black;
+    background: beige;
+    border-radius: 20px;
+    padding: 8px;
+    align-items: center;
+    text-align: center;
+}
+
+
+.food-card img {
+    width: 165px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+.food-card h3 {
+    font-size: 16px;
+}
+
+.place {
+    font-size: 14px;
+}
+
+.food-item {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+
+footer {
+    bottom: 0;
+    background: red;
+    position: fixed;
+    width: 100%;
+    text-align: center;
+    left: 0;
+    padding: 12px 0;
+}
